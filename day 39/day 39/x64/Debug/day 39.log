@@ -1,0 +1,5 @@
+﻿  add.cpp
+C:\code\2026-c\day 39\day 39\add.cpp(6,19): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+C:\code\2026-c\day 39\day 39\add.cpp(26,55): warning C4244: “=”: 从“ll”转换到“int”，可能丢失数据
+C:\code\2026-c\day 39\day 39\add.cpp(27,28): warning C4244: “=”: 从“ll”转换到“int”，可能丢失数据
+  day 39.vcxproj -> C:\code\2026-c\day 39\x64\Debug\day 39.exe
