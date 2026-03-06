@@ -1,0 +1,5 @@
+﻿  add.cpp
+C:\code\2026-c\xianduanshu\xianduanshu\add.cpp(7,19): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+C:\code\2026-c\xianduanshu\xianduanshu\add.cpp(43,8): warning C4244: “初始化”: 从“ll”转换到“int”，可能丢失数据
+C:\code\2026-c\xianduanshu\xianduanshu\add.cpp(43,21): warning C4244: “初始化”: 从“ll”转换到“int”，可能丢失数据
+  xianduanshu.vcxproj -> C:\code\2026-c\xianduanshu\x64\Debug\xianduanshu.exe
