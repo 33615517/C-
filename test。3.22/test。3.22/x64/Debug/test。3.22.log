@@ -1,0 +1,4 @@
+﻿  add.cpp
+C:\code\2026-c\test。3.22\test。3.22\add.cpp(9,19): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+C:\code\2026-c\test。3.22\test。3.22\add.cpp(25,14): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+  test。3.22.vcxproj -> C:\code\2026-c\test。3.22\x64\Debug\test。3.22.exe
