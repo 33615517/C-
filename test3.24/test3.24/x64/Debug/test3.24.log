@@ -1,0 +1,4 @@
+﻿  add.cpp
+C:\code\2026-c\test3.24\test3.24\add.cpp(9,19): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+C:\code\2026-c\test3.24\test3.24\add.cpp(61,18): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+  test3.24.vcxproj -> C:\code\2026-c\test3.24\x64\Debug\test3.24.exe
