@@ -1,0 +1,7 @@
+﻿  add.cpp
+C:\code\2026-c\test3.29\test3.29\add.cpp(5,19): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+C:\code\2026-c\test3.29\test3.29\add.cpp(13,10): warning C4244: “初始化”: 从“double”转换到“ll”，可能丢失数据
+C:\code\2026-c\test3.29\test3.29\add.cpp(13,24): warning C4244: “初始化”: 从“double”转换到“ll”，可能丢失数据
+C:\code\2026-c\test3.29\test3.29\add.cpp(13,38): warning C4244: “初始化”: 从“double”转换到“ll”，可能丢失数据
+C:\code\2026-c\test3.29\test3.29\add.cpp(13,51): warning C4244: “初始化”: 从“double”转换到“ll”，可能丢失数据
+  test3.29.vcxproj -> C:\code\2026-c\test3.29\x64\Debug\test3.29.exe
